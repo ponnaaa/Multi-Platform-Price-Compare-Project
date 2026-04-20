@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background: #efefee;
+  color: #050505;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.border-2p {
+  border: 2px solid #111111;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 0.93;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+}
+
+.section-title {
+  font-size: clamp(2.25rem, 6vw, 4.5rem);
+  line-height: 0.95;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+.kicker {
+  font-family: "Courier New", monospace;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #5e6170;
+}
+
+input::placeholder {
+  color: #a0a0b6;
+}
